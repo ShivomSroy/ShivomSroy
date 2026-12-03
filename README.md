@@ -1,17 +1,23 @@
 ## 💫 About Me:
 
-Hi, I’m Shivom Singha Roy 👋
+Hi, I'm Shivom Singha Roy 👋
 
-Full-Stack Web Developer | Turning ideas into fast, scalable web apps
+CSE Student | Java & DSA Learner | Aspiring Backend Developer
 
 
-I build complete web applications, from clean, responsive front-ends to solid back-end APIs and databases. I enjoy solving real problems with simple, maintainable code and I’m always learning something new.
+I'm a computer science student who enjoys breaking problems down and turning them into clean, working code. I'm building my foundation in Java and Data Structures & Algorithms, and I'm always learning something new.
 
 # 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 # 🛠️ What I Do
-Build responsive, user-friendly interfaces,
-Design and develop RESTful APIs and server-side logic,
-Work with databases, authentication, and deployment,
-Turn designs and ideas into working products.
+Write Java programs using OOP concepts,
+Practice DSA and problem solving regularly,
+Build small projects to apply what I learn,
+Work towards a software engineering internship.
+
+# 🎯 Currently Learning
+Java (OOP, Collections), Data Structures & Algorithms, Git & GitHub
+
+# 📫 Connect with me
+[LinkedIn](your-linkedin-link)
