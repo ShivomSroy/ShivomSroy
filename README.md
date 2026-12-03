@@ -20,4 +20,4 @@ Work towards a software engineering internship.
 Java (OOP, Collections), Data Structures & Algorithms, Git & GitHub
 
 # 📫 Connect with me
-[LinkedIn](your-linkedin-link)
+[LinkedIn](https://www.linkedin.com/in/shivom-singha-roy-2ba848380/)
