@@ -11,7 +11,12 @@ CSE Student | Java & DSA Learner | Aspiring Backend Developer
 I'm a computer science student who enjoys breaking problems down and turning them into clean, working code. I'm building my foundation in Java and Data Structures & Algorithms, and I'm always learning something new.
 </em></em>
 
-🔗 **Live site:** https://portfolio-henna-seven-6rxzksf428.vercel.app
+<a href="https://portfolio-henna-seven-6rxzksf428.vercel.app">
+  <img src="https://img.shields.io/badge/🌐_View_Live_Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
+<a href="https://github.com/ShivomSroy">
+  <img src="https://img.shields.io/badge/GitHub-ShivomSroy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
