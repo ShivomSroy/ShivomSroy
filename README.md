@@ -11,6 +11,8 @@ CSE Student | Java & DSA Learner | Aspiring Backend Developer
 I'm a computer science student who enjoys breaking problems down and turning them into clean, working code. I'm building my foundation in Java and Data Structures & Algorithms, and I'm always learning something new.
 </em></em>
 
+🔗 **Live site:** https://portfolio-henna-seven-6rxzksf428.vercel.app
+
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shivomsroy"><img src="https://www.gitskins.com/api/section/stats?username=shivomsroy&theme=github-dark&mode=dark" alt="shivomsroy's GitHub Stats" width="49%" /></a> -->
